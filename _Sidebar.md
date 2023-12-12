@@ -10,7 +10,7 @@
 
 + **Making New Cards**
 
-  + [Defining a Card Pack](MakingCardPacks)
+  + [Defining a Card Pack](Making%20Card%20Packs)
   + [Defining Cards](DefiningCards)
   + [API](API)
     + [Enigma](APIEnigma)
