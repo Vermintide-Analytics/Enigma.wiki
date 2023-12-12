@@ -4,7 +4,7 @@
 
 + **Playing Enigma**
 
-  + [Getting Started](How_to_Play)
+  + [Getting Started](How%20to%20Play)
   + [Cards](PlayingCards)
   + [Making a Deck](PlayingDecks)
 
