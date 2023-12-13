@@ -20,4 +20,4 @@ Player-specific data is stored in two properties `local_data` and `peer_data`:
 
 + `data_by_unit` - table
   + Allows finding the corresponding `local_data` or `peer_data` instance starting with a `unit`
-  + Whenever a BulldozerPlayer is assigned to `local_data` or a RemotePlayer is assigned to one of the `peer_data`s, `data_by_unit[player_unit]` is set to that data
+  + Whenever a BulldozerPlayer is assigned to `local_data` or a RemotePlayer is assigned to one of the tables in `peer_data`, `data_by_unit[player_unit]` is set to that data
