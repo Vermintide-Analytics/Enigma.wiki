@@ -6,7 +6,7 @@
 
   + [Getting Started](How+to+Play)
   + [Cards](Playing+the+Game+-+Cards)
-  + [Making a Deck](Playing+the+Game+-+Decks)
+  + [Making a Deck](Playing-the-Game-‐-Cards)
 
 + **Making New Cards**
 
