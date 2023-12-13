@@ -1,8 +1,8 @@
 When you have defined a card pack, you get access to the following functions:
-+ register_passive_cards
-+ register_attack_cards
-+ register_ability_cards
-+ register_chaos_cards
++ `register_passive_cards`
++ `register_attack_cards`
++ `register_ability_cards`
++ `register_chaos_cards`
 
 They each take a table of card definitions. The index of each definition is the card ID, and must be unique within that card pack.
 
