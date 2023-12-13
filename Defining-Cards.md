@@ -58,6 +58,7 @@ Cards have many optional properties to define which allow for flexible behavior.
 + `update_local` `update_server` `update_remote` - Called every update
   + Parameters:
     + `card`
+    + `dt`
 + `on_draw_local` `on_draw_server` `on_draw_remote` - Called after this card is drawn (moves from the draw pile to the hand)
   + Parameters:
     + `card`
