@@ -8,7 +8,7 @@
   + [Cards](Playing-the-Game-‐-Cards)
   + [Making a Deck](Playing-the-Game-‐-Decks)
 
-+ **Making New Cards**
++ **Developing New Cards**
 
   + [Defining a Card Pack](Making+Card+Packs)
   + [Defining Cards](Defining+Cards)
