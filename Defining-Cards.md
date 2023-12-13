@@ -33,7 +33,8 @@ The following properties **must** be defined for any card:
 
 Cards have many optional properties to define which allow for flexible behavior.
 
-**Keywords** - defining any of these will show the keyword on the card automatically
+## **Keywords**
+Defining any of these will show the keyword on the card automatically
 + `channel` - number (duration in seconds)
 + `charges` - number (starting charges)
 + `double_agent` - boolean
@@ -42,7 +43,8 @@ Cards have many optional properties to define which allow for flexible behavior.
 + `unplayable` - boolean
 + `warp_hungry` - number (duration in seconds)
 
-**Functions** - Most functions come with 3 versions that can be defined separately. These are `local`, `server`, and `remote`. The `local` version of the function is run for the player who "owns" the card. The `server` version is run on the host's version of the card. The `remote` version is run for all players other than the owner of the card. Note that this means that if you are the host, your cards will call both the `server` and `local` versions of functions. If someone else is the host, your cards in their game will call both the `server` and `remote` functions. The first parameter for each function is always the card itself.
+## **Functions**
+Most functions come with 3 versions that can be defined separately. These are `local`, `server`, and `remote`. The `local` version of the function is run for the player who "owns" the card. The `server` version is run on the host's version of the card. The `remote` version is run for all players other than the owner of the card. Note that this means that if you are the host, your cards will call both the `server` and `local` versions of functions. If someone else is the host, your cards in their game will call both the `server` and `remote` functions. The first parameter for each function is always the card itself.
 + `on_location_changed_local` `on_location_changed_server` `on_location_changed_remote` - Called after this card moves from one pile to another
   + Parameters:
     + `card`
@@ -74,3 +76,27 @@ Cards have many optional properties to define which allow for flexible behavior.
     + `card`
     + `property` - string
     + `value`
+
+## **Display Properties**
++ `description_lines` - Standard card text, typically describes what happens when the card is played
++ `retain_descriptions` - Describes effects while the card is in your hand. Each entry comes with the header "Retain"
++ `auto_descriptions` - Describes when the card will be played automatically. Each entry comes with the header "Auto"
++ `condition_descriptions` - Describes when the card is allowed to be played manually. Each entry comes with the header "Condition"
+
+Each display property is defined as a table containing a list of "string format" tables.
+Example:
+```lua
+description_lines = {
+    {
+        format = "description_1_localization_id",
+        parameters = { param_1, param_2 }
+    },
+    {
+        format = "description_2_localization_id",
+        parameters = { param_1, param_2 }
+    },
+}
+```
+
+## **Other Optional Properties**
++ `duration` - duration in seconds, if defined this will be displayed at the top left of the card
