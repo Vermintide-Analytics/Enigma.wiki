@@ -26,6 +26,7 @@ pack_handle.register_attack_cards({
 })
 ```
 
+## **Required Properties**
 The following properties **must** be defined for any card:
 + `name` - localization id of the card's name
 + `rarity` - string `common|rare|epic|legendary`
