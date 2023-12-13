@@ -11,8 +11,8 @@
 + **Making New Cards**
 
   + [Defining a Card Pack](Making%20Card%20Packs)
-  + [Defining Cards](DefiningCards)
+  + [Defining Cards](Defining%20Cards)
   + [API](API)
-    + [Enigma](APIEnigma)
-    + [Card Game](APICardGame)
-    + [Buff](APIBuff)
+    + [Enigma](Enigma%20API)
+    + [Card Game](Card%20Game%20API)
+    + [Buff](Buff%20API)
