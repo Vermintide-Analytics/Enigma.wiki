@@ -6,6 +6,7 @@
 
 # Keywords
 + **Auto** - When the specified condition is met, the card will automatically be played
++ **Charges** - When played with more than 1 charge remaining, this card will lose 1 charge instead of being discarded.
 + **Condition** - When the specified condition is **not** met, the card cannot be played (manually or automatically)
 + **Retain** - Specifies an effect that is only granted by this card while it is in your hand
 + **Channel** - Before being played, the player must focus on playing the card without interruption. Player actions, movement, being damaged, block broken, etc. will interrupt channeling
