@@ -14,7 +14,7 @@ local mod = get_mod("MyMod")
 local enigma = get_mod("Enigma")
 
 -- Tell Enigma that your mod wants to define new cards or pre-built decks. It will return a table with functions for defining card packs and pre-built decks.
-local my_mod_enigma = enigma:register_mod("MyMod")
+local my_mod_enigma = enigma.managers.mod:register_mod("MyMod")
 
 -- Define a new card pack
 local card_pack_id = "my_card_pack"
