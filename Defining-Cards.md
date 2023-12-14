@@ -51,10 +51,18 @@ Most functions come with 3 versions that can be defined separately. These are `l
     + `card`
     + `old_location` - string `draw_pile|hand|discard_pile|out_of_play_pile`
     + `new_location` - string `draw_pile|hand|discard_pile|out_of_play_pile`
-+ `on_any_card_drawn_local` `on_any_card_drawn_server` `on_any_card_drawn_remote` - Called after any card moves from the `draw_pile` to the `hand`
++ `on_any_card_drawn_local` `on_any_card_drawn_server` `on_any_card_drawn_remote` - Called after any card is drawn
   + Parameters:
     + `card`
     + `drawn_card`
++ `on_any_card_played_local` `on_any_card_played_server` `on_any_card_played_remote` - Called after any card is played
+  + Parameters:
+    + `card`
+    + `played_card`
++ `on_any_card_discarded_local` `on_any_card_discarded_server` `on_any_card_discarded_remote` - Called after any card is discarded
+  + Parameters:
+    + `card`
+    + `played_card`
 + `on_game_start_local` `on_game_start_server` `on_game_start_remote` - Called when Enigma starts the game, before the first card is drawn
   + Parameters:
     + `card`
