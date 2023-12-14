@@ -18,7 +18,7 @@ local my_mod_enigma = enigma.managers.mod:register_mod("MyMod")
 
 -- Define a new card pack
 local card_pack_id = "my_card_pack"
-local card_pack_name = "My Cards"
+local card_pack_name = "card_pack_name_localization_id"
 local my_card_pack = my_mod_enigma.register_card_pack(card_pack_id, card_pack_name)
 
 -- my_card_pack has these functions:
