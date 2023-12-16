@@ -20,16 +20,24 @@ In the deck editor, you can edit the name of the deck and the cards in it. The p
 
 # Playing
 
-+ To draw and play cards, Enigma introduces 2 new resources.
-  + **Card Draws**
-    + Used to move cards from your draw pile to your hand
-    + You gain card draws as you progress through the level, as well as a small amount while your team is under threat of enemies
-  + **Warpstone**
-    + Used to play cards
-    + You gain a small amount of warpstone passively. You also gain warpstone when damaged, or when you damage or stagger enemies
-+ Cards move between 4 places:
-  + The **Draw Pile** is where cards reside at the beginning of the game. When you draw a card, it comes from here and goes to your hand
-  + The **Hand** is where you can play cards from. It can hold up to 5 cards
-  + The **Discard Pile** is where cards go after being played (or discarded)
-  + Out of the game - cards with the Ephemeral keyword are removed from the game
+## Resources
+
+To draw and play cards, Enigma introduces 2 new resources.
++ **Card Draws** <img src="https://github.com/Vermintide-Analytics/Enigma/assets/87454156/986df067-40df-46c2-92f4-177f763f94d1" alt="image" width="6%" height="auto">
+  + Used to move cards from your draw pile to your hand
+  + You gain card draws as you progress through the level, as well as a small amount while your team is under threat of enemies
++ **Warpstone** <img src="https://github.com/Vermintide-Analytics/Enigma/assets/87454156/c4eb3483-1a92-440b-8010-d8944d62777a" alt="image" width="6%" height="auto">
+  + Used to play cards
+  + You gain a small amount of warpstone passively. You also gain warpstone when damaged, or when you damage or stagger enemies
+
+## Card Lifecycle
+
++ **Draw Pile** <img src="https://github.com/Vermintide-Analytics/Enigma/assets/87454156/9c854c54-d201-429a-9d8a-16dfafb13278" alt="image" width="6%" height="auto">
+  + Cards start here at the beginning of the game. When you draw a card, it comes from here and goes to your hand
++ **Hand**
+  + Where you can play cards from. It can hold up to 5 cards
++ **Discard Pile** <img src="https://github.com/Vermintide-Analytics/Enigma/assets/87454156/4b30aa9c-3163-4bf9-939f-0df7e0566b2b" alt="image" width="6%" height="auto">
+  + Where cards go after being played (or discarded)
++ Out of the game
+  + Cards with the Ephemeral keyword are removed from the game when played
 
