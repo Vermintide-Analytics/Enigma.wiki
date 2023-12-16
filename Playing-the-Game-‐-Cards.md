@@ -1,7 +1,7 @@
 # Types of Cards
 + **Passive** - grant a permanent effect
 + **Attack** - damage enemies
-+ **Ability** - do not damage enemies or grant permanent effects
++ **Ability** - grant an effect other than a permanent effect or damaging enemies
 + **Chaos** - detrimental to the player
 
 # Keywords
