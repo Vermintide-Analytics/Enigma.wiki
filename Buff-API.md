@@ -1,8 +1,15 @@
+# Functions
+
+| Function           | Parameters                                                                                                                          | Output | Notes                                                                                                                                                                                                       |
+|--------------------|-------------------------------------------------------------------------------------------------------------------------------------|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `buff:update_stat` | `unit` - unit to buff<br>`stat` - stat name<br>`difference` - value to add                                                          |        | `unit` must be a unit that the buff manager is tracking<br>`stat` can be a custom stat name or a built-in stat                                                                                              |
+| `buff:surge_stat`  | `unit` - unit to buff<br>`stat` - stat name<br>`difference` - value to add (then remove later)<br>`duration` - seconds of buff time |        | `unit` must be a unit that the buff manager is tracking<br>`stat` can be a custom stat name or a built-in stat<br><br>The buff manager will automatically remove the added value at the end of the duration |
+
 # Stats
 
 ## Custom
 
-All `chance_*` stats work with values between 0 and 1. 0 is a 0% chance. 1 or higher is 100% chance
+All `chance_*` stats work in a 0-1 scale. 0 or lower is a 0% chance. 1 or higher is 100% chance
 | Stat                                  | Default | Notes                                                                       |
 |---------------------------------------|---------|-----------------------------------------------------------------------------|
 | cannot_use_career_skill               | 0       | If greater than 0, player is prevented from using their career skill        |
