@@ -5,7 +5,7 @@
 + **Chaos** - detrimental to the player
 
 # Keywords
-+ **Auto** - When the specified condition is met, the card will automatically be played
++ **Auto** - When the specified condition is met, the card will automatically be played. Unless otherwise mentioned, this is only active when the card is in your hand.
 + **Charges** - When played with more than 1 charge remaining, this card will lose 1 charge instead of being discarded.
 + **Condition** - When the specified condition is **not** met, the card cannot be played (manually or automatically)
 + **Retain** - Specifies an effect that is only granted by this card while it is in your hand
