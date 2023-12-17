@@ -1,0 +1,59 @@
+# Defining Events in Cards
+
+Cards can define functions which will be called after certain game events have occurred. Different versions of these can be defined for the `local`, `server` and `remote` contexts. The first argument passed to these functions will always be the card, and the remaining arguments depends on the specific event. An example of how this looks:
+
+```lua
+card_id = {
+    name = "card_name",
+    cost = 1,
+    rarity = enigma.CARD_RARITY.common,
+
+    events_local = {
+        player_leeched = function(card, disabled_unit, disabler_unit)
+            -- Do something to react to a player being leeched
+        end
+    },
+    events_server = {
+        player_leeched = function(card, disabled_unit, disabler_unit)
+            -- Do something to react to a player being leeched
+        end
+    },
+    events_remote = {
+        player_leeched = function(card, disabled_unit, disabler_unit)
+            -- Do something to react to a player being leeched
+        end
+    }
+}
+```
+
+# Events
+
+| Event                           | Parameters                                                                                                                                                                                                                                                                                                      | Notes                 |
+|---------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------|
+| `enemy_damaged`                 | health_extension<br>attacker_unit<br>damage_amount<br>hit_zone_name<br>damage_type<br>hit_position<br>damage_direction<br>damage_source_name<br>hit_ragdoll_actor<br>source_attacker_unit<br>hit_react_type<br>is_critical_strike<br>added_dot<br>first_hit<br>total_hits<br>attack_type<br>backstab_multiplier |                       |
+| `enemy_healed`                  | health_extension<br>healer_unit<br>heal_amount<br>heal_source_name<br>heal_type                                                                                                                                                                                                                                 |                       |
+| `enemy_killed`                  | killed_unit<br>killing_blow                                                                                                                                                                                                                                                                                     |                       |
+| `enemy_spawned`                 | spawned_unit<br>breed<br>spawn_pos<br>spawn_category<br>spawn_type<br>optional_data                                                                                                                                                                                                                             |                       |
+| `enemy_staggered`               | (TODO)                                                                                                                                                                                                                                                                                                          | Server only<br>(TODO) |
+|                                 |                                                                                                                                                                                                                                                                                                                 |                       |
+| `player_block`                  | blocking_unit<br>attacker_unit<br>fatigue_type                                                                                                                                                                                                                                                                  |                       |
+| `player_block_broken`           | blocking_unit<br>attacker_unit<br>fatigue_type                                                                                                                                                                                                                                                                  |                       |
+| `player_damaged`                | health_extension<br>attacker_unit<br>damage_amount<br>hit_zone_name<br>damage_type<br>hit_position<br>damage_direction<br>damage_source_name<br>hit_ragdoll_actor<br>source_attacker_unit<br>hit_react_type<br>is_critical_strike<br>added_dot<br>first_hit<br>total_hits<br>attack_type<br>backstab_multiplier |                       |
+| `player_disabled`               | disabled_unit<br>disable_type<br>disabler                                                                                                                                                                                                                                                                       |                       |
+| `player_dodge`                  | (TODO)                                                                                                                                                                                                                                                                                                          |                       |
+| `player_freed`                  | (TODO)                                                                                                                                                                                                                                                                                                          |                       |
+| `player_healed`                 | health_extension<br>healer_unit<br>heal_amount<br>heal_source_name<br>heal_type                                                                                                                                                                                                                                 |                       |
+| `player_hooked`                 | hooked_unit<br>disabler                                                                                                                                                                                                                                                                                         |                       |
+| `player_invisible`              | player_unit                                                                                                                                                                                                                                                                                                     |                       |
+| `player_jump`                   | jumping_player_unit                                                                                                                                                                                                                                                                                             |                       |
+| `player_killed`                 | killed_unit<br>killing_blow                                                                                                                                                                                                                                                                                     |                       |
+| `player_knocked_down`           | player_unit                                                                                                                                                                                                                                                                                                     |                       |
+| `player_leeched`                | leeched_unit<br>disabler                                                                                                                                                                                                                                                                                        |                       |
+| `player_picked_up_from_respawn` | (TODO)                                                                                                                                                                                                                                                                                                          |                       |
+| `player_pounced`                | pounced_unit<br>disabler                                                                                                                                                                                                                                                                                        |                       |
+| `player_reload`                 | reloading_player_unit                                                                                                                                                                                                                                                                                           |                       |
+| `player_respawn`                | respawned_player_unit                                                                                                                                                                                                                                                                                           |                       |
+| `player_timed_block`            | blocking_unit<br>attacker_unit                                                                                                                                                                                                                                                                                  |                       |
+| `player_revived`                | revived_unit<br>reviver_unit                                                                                                                                                                                                                                                                                    |                       |
+| `player_visible`                | player_unit                                                                                                                                                                                                                                                                                                     |                       |
+| `player_waiting_for_rescue`     | (TODO)                                                                                                                                                                                                                                                                                                          |                       |
