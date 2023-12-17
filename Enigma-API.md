@@ -1,13 +1,15 @@
 # Math/Random
 
-Enigma's random functions use Enigma's random seed. If you don't want to use that, use the game's existing random functions.
-+ `enigma:n_random_indexes(array_size, n)` -> `table`
-  + Returns a table of `n` unique random numbers in the range [1, array_size]
-+ `enigma:random()` -> `number` [0,1)
-+ `enigma:random_range(min, max)` -> `number` [min, max)
-+ `enigma:random_range_int(min, max)` -> `number` [min, max]
-+ `enigma:shuffle(array)`
-+ `enigma:test_chance(chance)` -> `boolean` If chance is 0, this will always be false. If chance is 1, always true.
+Enigma's random functions use Enigma's own internal random seed. If you want control over the seed, don't use these!
+
+| Function                  | Parameters                                                                                    | Output                            | Notes                                                                                               |
+|---------------------------|-----------------------------------------------------------------------------------------------|-----------------------------------|-----------------------------------------------------------------------------------------------------|
+| `enigma:n_random_indexes` | `array_size` (number) - max index to generate<br>`n` (number) - number of indexes to generate | `array` of unique indexes         |                                                                                                     |
+| `enigma:random`           |                                                                                               | `number` range [0,1)              |                                                                                                     |
+| `enigma:random_range`     | `min` (number)<br>`max` (number)                                                              | `number` range [min,max)          |                                                                                                     |
+| `enigma:random_range_int` | `min` (number)<br>`max` (number)                                                              | `number` integer, range [min,max] |                                                                                                     |
+| `enigma:shuffle`          | `array` (table)                                                                               |                                   |                                                                                                     |
+| `enigma:test_chance`      | `chance` (number)                                                                             | `boolean`                         | If `chance <= 0` this will always return `false`<br>If `chance >= 1` this will always return `true` |
 
 # Miscellaneous
 + `enigma:distance_between_units(unit_1, unit_2)` -> `number?`
