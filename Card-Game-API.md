@@ -24,32 +24,17 @@ Player-specific data is stored in two properties `local_data` and `peer_data`:
 
 # Functions
 
-+ `card_game:active_channel()` -> `table?` active channel data (if channeling)
-+ `card_game:cancel_channel()`
-+ `card_game:is_in_game()` -> `boolean` in game
-+ `card_game:shuffle_card_into_draw_pile(card)` -> `boolean` success, `string?` failure reason
-  + `card` - the card to shuffle into the draw pile
-+ `card_game:shuffle_new_card_into_draw_pile(card_id)` -> `boolean` success, `string?` failure reason
-  + `card_id` - `string` the id of the card to create an shuffle into the draw pile
-+ `card_game:try_discard_card(card, discard_type)` -> `boolean` success, `string?` failure reason
-  + `card` - the card to discard
-  + `discard_type` - `string?` either `manual` or `auto`. Default: `auto`
-+ `card_game:try_discard_card_from_draw_pile(index, discard_type)` -> `boolean` success, `string?` failure reason
-  + `index` - index of the desired card in the draw pile to discard
-  + `discard_type` - `string?` either `manual` or `auto`. Default: `auto`
-+ `card_game:try_discard_card_from_hand(index, discard_type)` -> `boolean` success, `string?` failure reason
-  + `index` - index of the desired card in the hand to discard
-  + `discard_type` - `string?` either `manual` or `auto`. Default: `auto`
-+ `card_game:try_draw_card(free)` -> `boolean` success, `string?` failure reason
-  + `free` - `boolean` if true, skip paying the card draw cost
-+ `card_game:try_play_card(card, skip_warpstone_cost, play_type)` -> `boolean` success, `string?` failure reason
-  + `card` - the card to play
-  + `skip_warpstone_cost` - `boolean` if true, skip paying the card's warpstone cost
-  + `play_type` - `string?` either `manual` or `auto`. Default: `auto`
-+ `card_game:try_play_card_from_draw_pile(index, skip_warpstone_cost)` -> `boolean` success, `string?` failure reason
-  + `index` - index of the desired card in the draw pile to play
-  + `skip_warpstone_cost` - `boolean` if true, skip paying the card's warpstone cost
-+ `card_game:try_play_card_from_hand(index, skip_warpstone_cost, play_type)` -> `boolean` success, `string?` failure reason
-  + `index` - index of the desired card in the hand to play
-  + `skip_warpstone_cost` - `boolean` if true, skip paying the card's warpstone cost
-  + `play_type` - `string?` either `manual` or `auto`. Default: `auto`
+| Function                                    | Parameters                                                                                                | Output                                         | Notes                                     |
+|---------------------------------------------|-----------------------------------------------------------------------------------------------------------|------------------------------------------------|-------------------------------------------|
+| `card_game:active_channel`                  |                                                                                                           | `channel_data` (table?)                        |                                           |
+| `card_game:cancel_channel`                  |                                                                                                           |                                                |                                           |
+| `card_game:is_in_game`                      |                                                                                                           | `in_game` (boolean)                            |                                           |
+| `card_game:shuffle_card_into_draw_pile`     | `card` (table)                                                                                            | `success` (boolean)<br>`fail_reason` (string?) |                                           |
+| `card_game:shuffle_new_card_into_draw_pile` | `card_id` (string)                                                                                        | `success` (boolean)<br>`fail_reason` (string?) |                                           |
+| `card_game:discard_card`                    | `card` (table)<br>`discard_type` (string?) Default "auto"                                                 | `success` (boolean)<br>`fail_reason` (string?) | `discard_type` either "manual" or "auto"  |
+| `card_game:discard_card_from_draw_pile`     | `index` (number)<br>`discard_type` (string?) Default "auto"                                               | `success` (boolean)<br>`fail_reason` (string?) |                                           |
+| `card_game:discard_card_from_hand`          | `index` (number)<br>`discard_type` (string?) Default "auto"                                               | `success` (boolean)<br>`fail_reason` (string?) |                                           |
+| `card_game:draw_card`                       | `free` (boolean)                                                                                          | `success` (boolean)<br>`fail_reason` (string?) | If `free`, card draw cost will be skipped |
+| `card_game:play_card`                       | `card` (table)<br>`skip_warpstone_cost` (boolean?) Default false<br>`play_type` (string) Default "auto"   | `success` (boolean)<br>`fail_reason` (string?) | `play_type` either "manual" or "auto"     |
+| `card_game:play_card_from_draw_pile`        | `index` (number)<br>`skip_warpstone_cost` (boolean?) Default false                                        | `success` (boolean)<br>`fail_reason` (string?) |                                           |
+| `card_game:play_card_from_hand`             | `index` (number)<br>`skip_warpstone_cost` (boolean?) Default false<br>`play_type` (string) Default "auto" | `success` (boolean)<br>`fail_reason` (string?) | `play_type` either "manual" or "auto"     |
