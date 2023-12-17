@@ -1,4 +1,6 @@
-+ [Enigma](Enigma+API)
-+ [Card Game](Card+Game+API)
-+ [Buff](Buff+API)
-+ [Events](Events+API)
+
+
++ [Enigma](Enigma+API) - General utility functions
++ [Card Game](Card+Game+API) - Card Game operations
++ [Buff](Buff+API) - Manipulating unit stats
++ [Events](Events+API) - Responding to in-game events
