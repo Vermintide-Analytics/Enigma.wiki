@@ -40,7 +40,7 @@ Defining any of these will show the keyword on the card automatically
 + `charges` - number (starting charges)
 + `double_agent` - boolean
 + `ephemeral` - boolean
-+ `infinite` - boolean
++ `echo` - boolean
 + `unplayable` - boolean
 + `warp_hungry` - number (duration in seconds)
 
