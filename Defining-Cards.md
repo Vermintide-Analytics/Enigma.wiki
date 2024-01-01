@@ -39,8 +39,8 @@ Defining any of these will show the keyword on the card automatically
 + `channel` - number (duration in seconds)
 + `charges` - number (starting charges)
 + `double_agent` - boolean
-+ `ephemeral` - boolean
 + `echo` - boolean
++ `ephemeral` - boolean
 + `unplayable` - boolean
 + `warp_hungry` - number (duration in seconds)
 
