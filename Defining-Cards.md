@@ -30,7 +30,7 @@ pack_handle.register_attack_cards({
 The following properties **must** be defined for any card:
 + `name` - localization id of the card's name
 + `rarity` - string `common|rare|epic|legendary`
-+ `cost` - number
++ `cost` - number OR "X"
 
 Cards have many optional properties to define which allow for flexible behavior.
 
@@ -62,7 +62,7 @@ Most functions come with 3 versions that can be defined separately. These are `l
 + `on_any_card_discarded_local` `on_any_card_discarded_server` `on_any_card_discarded_remote` - Called after any card is discarded
   + Parameters:
     + `card`
-    + `played_card`
+    + `discarded_card`
 + `on_game_start_local` `on_game_start_server` `on_game_start_remote` - Called when Enigma starts the game, before the first card is drawn
   + Parameters:
     + `card`
@@ -77,6 +77,7 @@ Most functions come with 3 versions that can be defined separately. These are `l
   + Parameters:
     + `card`
     + `play_type` - string `manual|auto`
+    + `net_x_cost` - number? - For X-cost cards, this is the "effective" amount of warpstone spent, accounting for any added/subtracted cost of the card. For example, if a player has 3 warpstone and has "All cards cost -1 warpstone" when they play an X-cost card, the `net_x_cost` will be 4. This parameter will be `nil` when the card is not an X-cost card.
 + `on_discard_local` `on_discard_server` `on_discard_remote` - Called after this card is discarded (moves from any pile to the discard pile)
   + Parameters:
     + `card`
