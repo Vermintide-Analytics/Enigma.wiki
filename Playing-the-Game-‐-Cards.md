@@ -24,4 +24,5 @@
 # Anatomy of a Card
 <img src="https://github.com/Vermintide-Analytics/Enigma/assets/87454156/c061f8c0-fddf-41b5-82a0-b02e3d10e569" alt="image" width="50%" height="auto">
 
-Some cards will also have a duration, which will be displayed at the top left of the card, similar to the warpstone cost.
++ Some cards will also have a duration, which will be displayed at the top left of the card, similar to the warpstone cost.
++ Some cards will cost X instead of a specific number. When played, you will spend all of your warpstone, changing the effect of the card based on how much was spent.
