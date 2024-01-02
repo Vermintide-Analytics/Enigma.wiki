@@ -7,6 +7,7 @@ It draws inspiration from popular card-based games such as:
 + Monster Train
 + Hearthstone
 + Magic the Gathering
++ Yu-Gi-Oh!
 
 If you have played these before, many of the mechanics and keywords should feel familiar!
 
@@ -25,10 +26,19 @@ In the deck editor, you can edit the name of the deck and the cards in it. The p
 To draw and play cards, Enigma introduces 2 new resources.
 + **Card Draws** <img src="https://github.com/Vermintide-Analytics/Enigma/assets/87454156/986df067-40df-46c2-92f4-177f763f94d1" alt="image" width="6%" height="auto">
   + Used to move cards from your draw pile to your hand
-  + You gain card draws as you progress through the level, as well as a small amount while your team is under threat of enemies
+  + You gain card draws in the following ways:
+    + As you progress through the level
+    + A small amount while your team is under threat of many enemies
+    + Some card effects may grant card draw or they may immediately draw cards for you!
 + **Warpstone** <img src="https://github.com/Vermintide-Analytics/Enigma/assets/87454156/c4eb3483-1a92-440b-8010-d8944d62777a" alt="image" width="6%" height="auto">
   + Used to play cards
   + You gain a small amount of warpstone passively. You also gain warpstone when damaged, or when you damage or stagger enemies
+    + As you progress through the level
+    + When you damage enemies
+    + When you stagger enemies
+    + When you take damage
+    + A tiny amount over time
+    + Some card effects may grant additional warpstone
 
 ## Card Lifecycle
 
