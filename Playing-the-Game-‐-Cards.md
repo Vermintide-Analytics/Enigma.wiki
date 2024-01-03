@@ -26,3 +26,7 @@
 
 + Some cards will also have a duration, which will be displayed at the top left of the card, similar to the warpstone cost.
 + Some cards will cost X instead of a specific number. When played, you will spend all of your warpstone, changing the effect of the card based on how much was spent.
+
+# Next Steps
+
+Check out [this page](Playing-the-Game+‐+Decks) to learn about how decks work in Enigma.
