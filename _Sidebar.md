@@ -5,7 +5,7 @@
 + **Playing Enigma**
 
   + [Getting Started](How+to+Play)
-  + [Cards](Playing-the-Game-‐-Cards)
+  + [Cards](Playing-the-Game+‐+Cards)
   + [Making a Deck](Playing-the-Game-‐-Decks)
 
 + **Developing New Cards**
