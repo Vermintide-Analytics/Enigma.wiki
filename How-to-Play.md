@@ -53,4 +53,4 @@ To draw and play cards, Enigma introduces 2 new resources.
 
 # Next Steps
 
-Check out [this page](Playing-the-Game+-+Cards) to learn all about Enigma Cards.
+Check out [this page](Playing-the-Game+‐+Cards) to learn all about Enigma Cards.
