@@ -32,9 +32,9 @@ All `chance_*` stats work in a 0-1 scale. 0 or lower is a 0% chance. 1 or higher
 | `card_draw_multiplier`                  | 1       | local   |                                                                                                                            |
 | `chance_ignore_assassin`                | 0       | server  | If procced, instantly executes the assassin that attempted to disable you                                                  |
 | `chance_ignore_blightstormer`           | 0       |         |                                                                                                                            |
-| `chance_ignore_fire_rat`                | 0       |         |                                                                                                                            |
+| `chance_ignore_fire_rat`                | 0       |         | You are still pushed by the fire, but not damaged by it                                                                                                                           |
 | `chance_ignore_globadier`               | 0       |         |                                                                                                                            |
-| `chance_ignore_gunner`                  | 0       |         |                                                                                                                            |
+| `chance_ignore_gunner`                  | 0       |         | Gunner bullets will pass through you                                                                                                                           |
 | `chance_ignore_leech`                   | 0       | server  | If procced, instantly executes the leech that attempted to disable you                                                     |
 | `chance_ignore_packmaster`              | 0       | server  | If procced, instantly executes the packmaster that attempted to disable you                                                |
 | `chance_instantly_slay_man_sized_enemy` | 0       |         |                                                                                                                            |
