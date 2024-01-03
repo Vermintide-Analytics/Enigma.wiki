@@ -51,3 +51,6 @@ To draw and play cards, Enigma introduces 2 new resources.
 + Out of the game
   + Cards with the Ephemeral keyword are removed from the game when played
 
+# Next Steps
+
+Check out [this page](Playing-the-Game+-+Cards) to learn all about Enigma Cards.
