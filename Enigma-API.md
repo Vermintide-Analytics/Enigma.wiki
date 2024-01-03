@@ -1,3 +1,5 @@
+The Enigma API is available directly from the Enigma mod. To get started, use `get_mod("Enigma")`
+
 # Math/Random
 
 Enigma's random functions use Enigma's own internal random seed. If you want control over the seed, don't use these!
