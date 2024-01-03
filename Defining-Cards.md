@@ -45,46 +45,18 @@ Defining any of these will show the keyword on the card automatically
 
 ## **Functions**
 Most functions come with 3 versions that can be defined separately. These are `local`, `server`, and `remote`. The `local` version of the function is run for the player who "owns" the card. The `server` version is run on the host's version of the card. The `remote` version is run for all players other than the owner of the card. Note that this means that if you are the host, your cards will call both the `server` and `local` versions of functions. If someone else is the host, your cards in their game will call both the `server` and `remote` functions. The first parameter for each function is always the card itself.
-+ `on_location_changed_local` `on_location_changed_server` `on_location_changed_remote` - Called after this card moves from one pile to another
-  + Parameters:
-    + `card`
-    + `old_location` - string `draw_pile|hand|discard_pile|out_of_play_pile`
-    + `new_location` - string `draw_pile|hand|discard_pile|out_of_play_pile`
-+ `on_any_card_drawn_local` `on_any_card_drawn_server` `on_any_card_drawn_remote` - Called after any card is drawn
-  + Parameters:
-    + `card`
-    + `drawn_card`
-+ `on_any_card_played_local` `on_any_card_played_server` `on_any_card_played_remote` - Called after any card is played
-  + Parameters:
-    + `card`
-    + `played_card`
-+ `on_any_card_discarded_local` `on_any_card_discarded_server` `on_any_card_discarded_remote` - Called after any card is discarded
-  + Parameters:
-    + `card`
-    + `discarded_card`
-+ `on_game_start_local` `on_game_start_server` `on_game_start_remote` - Called when Enigma starts the game, before the first card is drawn
-  + Parameters:
-    + `card`
-+ `update_local` `update_server` `update_remote` - Called every update
-  + Parameters:
-    + `card`
-    + `dt`
-+ `on_draw_local` `on_draw_server` `on_draw_remote` - Called after this card is drawn (moves from the draw pile to the hand)
-  + Parameters:
-    + `card`
-+ `on_play_local` `on_play_server` `on_play_remote` - Called when this card is played
-  + Parameters:
-    + `card`
-    + `play_type` - string `manual|auto`
-    + `net_x_cost` - number? - For X-cost cards, this is the "effective" amount of warpstone spent, accounting for any added/subtracted cost of the card. For example, if a player has 3 warpstone and has "All cards cost -1 warpstone" when they play an X-cost card, the `net_x_cost` will be 4. This parameter will be `nil` when the card is not an X-cost card.
-+ `on_discard_local` `on_discard_server` `on_discard_remote` - Called after this card is discarded (moves from any pile to the discard pile)
-  + Parameters:
-    + `card`
-+ `on_property_synced` - Called in other players' versions of this card after the `sync_property` function is called
-  + Parameters:
-    + `card`
-    + `property` - string
-    + `value`
+| Callbacks                                                                                         | Parameters                                                   | Notes                                                                                                                                                                                                                                                                                                                                                                                            |
+|---------------------------------------------------------------------------------------------------|--------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `on_location_changed_local`<br>`on_location_changed_server`<br>`on_location_changed_remote`       | `card`<br>`old_location` (string)<br>`new_location` (string) | Called AFTER a card has completed moving from one location to another, meaning it will already be in `new_location`.                                                                                                                                                                                                                                                                             |
+| `on_any_card_drawn_local`<br>`on_any_card_drawn_server`<br>`on_any_card_drawn_remote`             | `card`<br>`drawn_card`                                       | Called for all cards when any card is drawn                                                                                                                                                                                                                                                                                                                                                      |
+| `on_any_card_played_local`<br>`on_any_card_played_server`<br>`on_any_card_played_remote`          | `card`<br>`played_card`                                      | Called for all cards when any card is played                                                                                                                                                                                                                                                                                                                                                     |
+| `on_any_card_discarded_local`<br>`on_any_card_discarded_server`<br>`on_any_card_discarded_remote` | `card`<br>`discarded_card`                                   | Called for all cards when any card is discarded                                                                                                                                                                                                                                                                                                                                                  |
+| `on_game_start_local`<br>`on_game_start_server`<br>`on_game_start_remote`                         | `card`                                                       |                                                                                                                                                                                                                                                                                                                                                                                                  |
+| `update_local`<br>`update_server`<br>`update_remote`                                              | `card`<br>`dt`                                               |                                                                                                                                                                                                                                                                                                                                                                                                  |
+| `on_draw_local`<br>`on_draw_server`<br>`on_draw_remote`                                           | `card`                                                       |                                                                                                                                                                                                                                                                                                                                                                                                  |
+| `on_play_local`<br>`on_play_server`<br>`on_play_remote`                                           | `card`<br>`play_type` (string)<br>`net_x_cost` (number?)     | `play_type` - either "manual" or "auto"<br>`net_x_cost` - For X-cost cards, this is the "effective" amount of warpstone spent, accounting for any added/subtracted cost of the card. For example, if a player has 3 warpstone and has "All cards cost -1 warpstone" when they play an X-cost card, the `net_x_cost` will be 4. This parameter will be `nil` when the card is not an X-cost card. |
+| `on_discard_local`<br>`on_discard_server`<br>`on_discard_remote`                                  | `card`<br>`discard_type` (string)                            | `discard_type` - either "manual" or "auto"                                                                                                                                                                                                                                                                                                                                                       |
+| `on_property_synced`                                                                              | `card`<br>`property` (string)<br>`value`                     |                                                                                                                                                                                                                                                                                                                                                                                                  |
 
 ## **Display Properties**
 + `description_lines` - Standard card text, typically describes what happens when the card is played
