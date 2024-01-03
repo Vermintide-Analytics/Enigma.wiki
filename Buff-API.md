@@ -1,3 +1,5 @@
+The Enigma "Buff Manager" can be found using: `local buff = enigma.managers.buff`
+
 # Functions
 
 | Function           | Parameters                                                                                                                          | Output | Notes                                                                                                                                                                                                       |
