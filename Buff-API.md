@@ -21,6 +21,12 @@ All `chance_*` stats work in a 0-1 scale. 0 or lower is a 0% chance. 1 or higher
 | `added_card_cost_attack`                | 0       | local   | Adds or subtracts a flat warpstone cost to play attack cards.                                                              |
 | `added_card_cost_chaos`                 | 0       | local   | Adds or subtracts a flat warpstone cost to play chaos cards.                                                               |
 | `added_card_cost_passive`               | 0       | local   | Adds or subtracts a flat warpstone cost to play passive cards.                                                             |
+| `aggro`                                 | 0       | server  | Increases how much enemies that use the slot system want to attack this unit.                                              |
+| `aggro_beastmen`                        | 0       | server  | Increases how much beastmen enemies that use the slot system want to attack this unit.                                     |
+| `aggro_chaos`                           | 0       | server  | Increases how much chaos enemies that use the slot system want to attack this unit.                                        |
+| `aggro_elite`                           | 0       | server  | Increases how much elite enemies that use the slot system want to attack this unit.                                        |
+| `aggro_skaven`                          | 0       | server  | Increases how much skaven enemies that use the slot system want to attack this unit.                                       |
+| `aggro_trash`                           | 0       | server  | Increases how much enemies which are not elites, specials, or bosses that use the slot system want to attack this unit.    |
 | `attack_card_power_multiplier`          | 1       | server  |                                                                                                                            |
 | `cannot_use_career_skill`               | 0       | local   | If greater than 0, player is prevented from using their career skill                                                       |
 | `card_draw_multiplier`                  | 1       | local   |                                                                                                                            |
