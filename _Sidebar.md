@@ -16,6 +16,7 @@
     + [Enigma](Enigma+API)
     + [Card Game](Card+Game+API)
     + [Buff](Buff+API)
+    + [Warpstone/Warp Dust](Warp+API)
     + [Sound](Sound+API)
     + [Card Functions](Card+Functions)
     + [Events](Events+API)
