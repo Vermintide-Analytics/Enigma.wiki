@@ -83,5 +83,6 @@ description_lines = {
 
 ## **Other Optional Properties**
 + `duration` - duration in seconds, if defined this will be displayed at the top left of the card
++ `exclude_from_random_card_effects` - Prevent "random card" selection from picking this card
 + `fixed_cost` - If true, the card's cost cannot be modified, and will ignore +/- warpstone cost buffs that the player has
 + `name` - Localization ID of the card's name. Defaults to `card_pack_id .. "_" .. card_id`
