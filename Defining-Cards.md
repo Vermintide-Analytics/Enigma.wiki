@@ -72,7 +72,8 @@ Example:
 description_lines = {
     {
         format = "description_1_localization_id",
-        parameters = { param_1, param_2 }
+        parameters = { param_1, param_2 },
+        x_cost_parameters = { false, 1 }
     },
     {
         format = "description_2_localization_id",
@@ -80,6 +81,7 @@ description_lines = {
     },
 }
 ```
+In the first entry, `x_cost_parameters` tells the card renderer that the 2nd parameter given when localizing `description_1_localization_id` should change to reflect the modified cost of an X-cost card. Suppose `description_1_localization_id` is "Discard %i card, then Draw %i cards." By default, since x_cost_parameters[2] is 1, this would show as "Discard 1 card, then Draw (X+1) cards." Suppose the card's cost is then modified in-game to cost 1 more. The description will automatically update to "Discard 1 card, then Draw X cards."
 
 ## **Other Optional Properties**
 + `duration` - duration in seconds, if defined this will be displayed at the top left of the card
