@@ -41,6 +41,6 @@ All `chance_*` stats work in a 0-1 scale. 0 or lower is a 0% chance. 1 or higher
 | `chance_instantly_slay_man_sized_enemy` | 0       |         |                                                                                                                            |
 | `dodge_range`                           | 1       | local   |                                                                                                                            |
 | `dodge_speed`                           | 1       | local   |                                                                                                                            |
-| `jump_force`                            | 1       | local   | I think if multiply player gravity by X, multiplying jump force by sqrt(X) will give you the same jump height              |
+| `jump_force`                            | 1       | local   | I think if you multiply player gravity by X, multiplying jump force by sqrt(X) will give you the same jump height              |
 | `temporary_healing_received`            | 1       | server  |                                                                                                                            |
 | `warp_dust_multiplier`                  | 1       | local   |                                                                                                                            |
