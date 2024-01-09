@@ -37,11 +37,10 @@ Cards have many optional properties to define which allow for flexible behavior.
 Defining any of these will show the keyword on the card automatically
 + `channel` - number (duration in seconds)
 + `charges` - number (starting charges)
-+ `double_agent` - boolean
 + `echo` - boolean
 + `ephemeral` - boolean
++ `primordial` - boolean
 + `unplayable` - boolean
-+ `warp_hungry` - number (duration in seconds)
 
 ## **Functions**
 Most functions come with 3 versions that can be defined separately. These are `local`, `server`, and `remote`. The `local` version of the function is run for the player who "owns" the card. The `server` version is run on the host's version of the card. The `remote` version is run for all players other than the owner of the card. Note that this means that if you are the host, your cards will call both the `server` and `local` versions of functions. If someone else is the host, your cards in their game will call both the `server` and `remote` functions. The first parameter for each function is always the card itself.
@@ -84,7 +83,9 @@ description_lines = {
 In the first entry, `x_cost_parameters` tells the card renderer that the 2nd parameter given when localizing `description_1_localization_id` should change to reflect the modified cost of an X-cost card. Suppose `description_1_localization_id` is "Discard %i card, then Draw %i cards." By default, since x_cost_parameters[2] is 1, this would show as "Discard 1 card, then Draw (X+1) cards." Suppose the card's cost is then modified in-game to cost 1 more. The description will automatically update to "Discard 1 card, then Draw X cards."
 
 ## **Other Optional Properties**
++ `always_dirty` - set this flag to tell Enigma to re-draw this card every frame
 + `duration` - duration in seconds, if defined this will be displayed at the top left of the card
 + `exclude_from_random_card_effects` - Prevent "random card" selection from picking this card
 + `fixed_cost` - If true, the card's cost cannot be modified, and will ignore +/- warpstone cost buffs that the player has
 + `name` - Localization ID of the card's name. Defaults to `card_pack_id .. "_" .. card_id`
++ `texture_tint` - Color tint to apply to the card image
