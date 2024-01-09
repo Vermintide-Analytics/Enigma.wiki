@@ -8,17 +8,17 @@
 | Chaos     | Detrimental to the player                                          |
 
 # Keywords
-
-| Keyword          | Meaning                                                                                                                                                                    |
-|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Auto**         | When the specified condition is met, the card will automatically be played. Unless otherwise mentioned, this is only active when the card is in your hand                  |
-| **Charges**      | When played with more than 1 charge remaining, this card will lose 1 charge instead of being discarded                                                                     |
-| **Channel**      | Before being played, the player must focus on playing the card without interruption. Attacking, moving, being damaged, block broken, etc. will interrupt channeling |
-| **Condition**    | When the specified condition is **not** met, the card cannot be played (manually or automatically)                                                                         |
-| **Echo**         | After being played, this card is shuffled into your draw pile, and its cost is increased by 1                                                                                                     |
-| **Ephemeral**    | After being played, this card is removed from the game instead of going to your discard pile. Takes priority over **Echo**                                                                               |
-| **Retain**       | Specifies an effect that is only granted by this card while it is in your hand                                                                                             |
-| **Unplayable**   | This card cannot be played **manually** (but can still be played automatically)                                                                                            |
+| Keyword        | Meaning                                                                                                                                                             |
+|----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Auto**       | When the specified condition is met, the card will automatically be played. Unless otherwise mentioned, this is only active when the card is in your hand           |
+| **Charges**    | When played with more than 1 charge remaining, this card will lose 1 charge instead of being discarded                                                              |
+| **Channel**    | Before being played, the player must focus on playing the card without interruption. Attacking, moving, being damaged, block broken, etc. will interrupt channeling |
+| **Condition**  | When the specified condition is **not** met, the card cannot be played (manually or automatically)                                                                  |
+| **Echo**       | After being played, this card is shuffled into your draw pile, and its cost is increased by 1                                                                       |
+| **Ephemeral**  | After being played, this card is removed from the game instead of going to your discard pile. Takes priority over **Echo**                                          |
+| **Primordial** | Placed on the top of the deck at the start of the game                                                                                                              |
+| **Retain**     | Specifies an effect that is only granted by this card while it is in your hand                                                                                      |
+| **Unplayable** | This card cannot be played **manually** (but can still be played automatically)                                                                                     |
 
 
 # Anatomy of a Card
