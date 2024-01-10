@@ -30,6 +30,8 @@ pack_handle.register_attack_cards({
 The following properties **must** be defined for any card:
 + `rarity` - string `common|rare|epic|legendary`
 + `cost` - number OR "X"
++ `texture` - string
+  + This is not required for the card to function, but you won't have card art without it
 
 Cards have many optional properties to define which allow for flexible behavior.
 
