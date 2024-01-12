@@ -5,6 +5,7 @@ This guide will show you from start to finish how to make a simple card. The car
 ## Setting Up the Mod
 
 - Follow the steps to create a new Vermintide 2 mod. For this example, the mod will be called "MyMod" and the card pack will be called "My Card Pack"
+- Make sure your mod comes *after* (below) Enigma in your mod load order
 - Open up the main lua file of that mod, and paste the following
 - Be sure to replace "MyMod" with the id of your mod
 
