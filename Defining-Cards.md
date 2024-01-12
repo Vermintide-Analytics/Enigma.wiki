@@ -90,4 +90,5 @@ In the first entry, `x_cost_parameters` tells the card renderer that the 2nd par
 + `exclude_from_random_card_effects` - Prevent "random card" selection from picking this card
 + `fixed_cost` - If true, the card's cost cannot be modified, and will ignore +/- warpstone cost buffs that the player has
 + `name` - Localization ID of the card's name. Defaults to `card_pack_id .. "_" .. card_id`
++ `related_cards` - Table of card IDs which should be considered "related" to this card. These will show up to the side when this card is shown in a large view.
 + `texture_tint` - Color tint to apply to the card image
