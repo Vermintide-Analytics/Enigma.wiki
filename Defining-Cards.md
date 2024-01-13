@@ -30,10 +30,46 @@ pack_handle.register_attack_cards({
 The following properties **must** be defined for any card:
 + `rarity` - string `common|rare|epic|legendary`
 + `cost` - number OR "X"
-+ `texture` - string
-  + This is not required for the card to function, but you won't have card art without it
 
 Cards have many optional properties to define which allow for flexible behavior.
+
+## Texture Properties
+
++ `texture` - string
++ `texture_tint` - Color tint to apply to the card image
+
+
+## **Display Properties**
++ `name` - Localization ID of the card's name. If not specified, defaults to card_pack_id.."_"..card_id
+
++ Descriptions: each of these is defined as a table containing a list of "string format" tables.
+  + `description_lines` - Standard card text, typically describes what happens when the card is played
+  + `retain_descriptions` - Describes effects while the card is in your hand. Each entry comes with the header "Retain"
+  + `auto_descriptions` - Describes when the card will be played automatically. Each entry comes with the header "Auto"
+  + `condition_descriptions` - Describes when the card is allowed to be played manually. Each entry comes with the header "Condition"
+  + Example:
+```lua
+description_lines = {
+    {
+        format = "description_1_localization_id",
+        parameters = { param_1, param_2 },
+        x_cost_parameters = { false, 1 }
+    },
+    {
+        format = "description_2_localization_id",
+        parameters = { param_1, param_2 }
+    },
+}
+```
+In the first entry, `x_cost_parameters` tells the card renderer that the 2nd parameter given when localizing `description_1_localization_id` should change to reflect the modified cost of an X-cost card. Suppose `description_1_localization_id` is "Discard %i card, then Draw %i cards." By default, since x_cost_parameters[2] is 1, this would show as "Discard 1 card, then Draw (X+1) cards." Suppose the card's cost is then modified in-game to cost 1 more. The description will automatically update to "Discard 1 card, then Draw X cards."
+
+## **Other Optional Properties**
++ `always_dirty` - set this flag to tell Enigma to re-draw this card every frame
++ `duration` - duration in seconds, if defined this will be displayed at the top left of the card
++ `exclude_from_random_card_effects` - Prevent "random card" selection from picking this card
++ `fixed_cost` - If true, the card's cost cannot be modified, and will ignore +/- warpstone cost buffs that the player has
++ `name` - Localization ID of the card's name. Defaults to `card_pack_id .. "_" .. card_id`
++ `related_cards` - Table of card IDs which should be considered "related" to this card. These will show up to the side when this card is shown in a large view.
 
 ## **Keywords**
 Defining any of these will show the keyword on the card automatically
@@ -60,35 +96,3 @@ Most functions come with 3 versions that can be defined separately. These are `l
 | `on_play_local`<br>`on_play_server`<br>`on_play_remote`                                                       | `card`<br>`play_type` (string)<br>`net_x_cost` (number?)     | `play_type` - either "manual" or "auto"<br>`net_x_cost` - For X-cost cards, this is the "effective" amount of warpstone spent, accounting for any added/subtracted cost of the card. For example, if a player has 3 warpstone and has "All cards cost -1 warpstone" when they play an X-cost card, the `net_x_cost` will be 4. This parameter will be `nil` when the card is not an X-cost card. |
 | `on_discard_local`<br>`on_discard_server`<br>`on_discard_remote`                                              | `card`<br>`discard_type` (string)                            | `discard_type` - either "manual" or "auto"                                                                                                                                                                                                                                                                                                                                                       |
 | `on_property_synced`                                                                                          | `card`<br>`property` (string)<br>`value`                     |                                                                                                                                                                                                                                                                                                                                                                                                  |
-
-## **Display Properties**
-+ `description_lines` - Standard card text, typically describes what happens when the card is played
-+ `retain_descriptions` - Describes effects while the card is in your hand. Each entry comes with the header "Retain"
-+ `auto_descriptions` - Describes when the card will be played automatically. Each entry comes with the header "Auto"
-+ `condition_descriptions` - Describes when the card is allowed to be played manually. Each entry comes with the header "Condition"
-
-Each display property is defined as a table containing a list of "string format" tables.
-Example:
-```lua
-description_lines = {
-    {
-        format = "description_1_localization_id",
-        parameters = { param_1, param_2 },
-        x_cost_parameters = { false, 1 }
-    },
-    {
-        format = "description_2_localization_id",
-        parameters = { param_1, param_2 }
-    },
-}
-```
-In the first entry, `x_cost_parameters` tells the card renderer that the 2nd parameter given when localizing `description_1_localization_id` should change to reflect the modified cost of an X-cost card. Suppose `description_1_localization_id` is "Discard %i card, then Draw %i cards." By default, since x_cost_parameters[2] is 1, this would show as "Discard 1 card, then Draw (X+1) cards." Suppose the card's cost is then modified in-game to cost 1 more. The description will automatically update to "Discard 1 card, then Draw X cards."
-
-## **Other Optional Properties**
-+ `always_dirty` - set this flag to tell Enigma to re-draw this card every frame
-+ `duration` - duration in seconds, if defined this will be displayed at the top left of the card
-+ `exclude_from_random_card_effects` - Prevent "random card" selection from picking this card
-+ `fixed_cost` - If true, the card's cost cannot be modified, and will ignore +/- warpstone cost buffs that the player has
-+ `name` - Localization ID of the card's name. Defaults to `card_pack_id .. "_" .. card_id`
-+ `related_cards` - Table of card IDs which should be considered "related" to this card. These will show up to the side when this card is shown in a large view.
-+ `texture_tint` - Color tint to apply to the card image
