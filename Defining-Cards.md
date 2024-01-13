@@ -65,7 +65,9 @@ In the first entry, `x_cost_parameters` tells the card renderer that the 2nd par
 
 ## **Other Optional Properties**
 + `always_dirty` - set this flag to tell Enigma to re-draw this card every frame
-+ `duration` - duration in seconds, if defined this will be displayed at the top left of the card
++ `duration` - duration in seconds. Setting this on its own does not modify the card's behavior. It will do 2 things:
+  + When the card is played, Enigma will add an entry to the card's `active_durations` table. For example, if a card with a duration if played twice in quick succession, that card's `active_durations` table will have 2 entries until they each individually expire. Querying the `active_durations` table is most useful when designing complex effects that occur in response to game events only while the card's duration is active.
+  + A duration indicator be displayed at the top left of the card, for player convenience
 + `exclude_from_random_card_effects` - Prevent "random card" selection from picking this card
 + `fixed_cost` - If true, the card's cost cannot be modified, and will ignore +/- warpstone cost buffs that the player has
 + `name` - Localization ID of the card's name. Defaults to `card_pack_id .. "_" .. card_id`
