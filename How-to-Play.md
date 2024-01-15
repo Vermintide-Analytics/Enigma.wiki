@@ -1,6 +1,6 @@
 # Introduction
 
-**Enigma** is a mod that adds a card game element to Vermintide 2. This card game is *not* turn-based, but plays in real-time to seamlessly fit in with Vermintide's gameplay.
+**Enigma** is a mod that adds a card game element to Vermintide 2. This card game plays in real-time to seamlessly fit in with Vermintide's gameplay.
 
 It draws inspiration from popular card-based games such as:
 + Slay the Spire
