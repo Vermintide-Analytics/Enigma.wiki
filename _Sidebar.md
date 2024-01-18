@@ -10,9 +10,10 @@
 
 + **Developing New Cards**
 
+  + [Walkthrough](Example-Walkthrough)
+  + [Card Pack Mod Handle](Card+Pack+Mod+Handle)
   + [Defining a Card Pack](Making+Card+Packs)
   + [Defining Cards](Defining+Cards)
-  + [Walkthrough](Example-Walkthrough)
   + [API](API)
     + [Enigma](Enigma+API)
     + [Card Game](Card+Game+API)
