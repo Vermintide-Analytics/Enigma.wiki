@@ -72,6 +72,8 @@ In the first entry, `x_cost_parameters` tells the card renderer that the 2nd par
 + `fixed_cost` - If true, the card's cost cannot be modified, and will ignore +/- warpstone cost buffs that the player has, and any attempts to modify this card's cost will fail
 + `name` - Localization ID of the card's name. Defaults to `card_pack_id .. "_" .. card_id`
 + `related_cards` - Table of card IDs which should be considered "related" to this card. These will show up to the side when this card is shown in a large view.
++ `required_resource_packages` - Table (list) of resource package paths to load when an Enigma game starts.
+  + An example of when this is useful is to load the `resource_packages/careers/bw_necromancer` package for any card that can summon skeletons. Otherwise the skeletons will be completely silent and the logs might be filled will "failed to play sound event" warnings
 
 ## **Keywords**
 Defining any of these will show the keyword on the card automatically
