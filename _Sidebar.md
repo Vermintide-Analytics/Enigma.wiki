@@ -11,7 +11,7 @@
 + **Developing New Cards**
 
   + [Walkthrough](Example-Walkthrough)
-  + [Card Pack Mod Handle](Card+Pack+Mod+Handle)
+  + [Mod Handle](Card+Pack+Mod+Handle)
   + [Card Pack Handle](Card+Pack+Handle)
   + [Defining a Card Pack](Making+Card+Packs)
   + [Defining Cards](Defining+Cards)
