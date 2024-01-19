@@ -27,6 +27,10 @@
 + Some cards will also have a duration, which will be displayed at the top left of the card, similar to the warpstone cost.
 + Some cards will cost X instead of a specific number. When played, you will spend all of your warpstone, changing the effect of the card based on how much was spent.
 
+# Other Terms
+
++ **Fizzle** - When a card is played automatically (i.e. as a result of another card's effect) and something would normally prevent it from being played (not having enough warpstone, or the card's condition is not met), the card will "fizzle" instead of being played. The card's effects and keywords will be completely ignored, meaning that the card will go to the discard pile even if it has the "Echo" or "Ephemeral" keywords. Cards with effects that trigger when a card is played will still react to a card fizzling in the same way
+
 # Next Steps
 
 Check out [this page](Playing-the-Game+‐+Decks) to learn about how decks work in Enigma.
