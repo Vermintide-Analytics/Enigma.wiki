@@ -63,6 +63,25 @@ description_lines = {
 ```
 In the first entry, `x_cost_parameters` tells the card renderer that the 2nd parameter given when localizing `description_1_localization_id` should change to reflect the modified cost of an X-cost card. Suppose `description_1_localization_id` is "Discard %i card, then Draw %i cards." By default, since x_cost_parameters[2] is 1, this would show as "Discard 1 card, then Draw (X+1) cards." Suppose the card's cost is then modified in-game to cost 1 more. The description will automatically update to "Discard 1 card, then Draw X cards."
 
+## **Sound Effect Properties**
++ sounds_2D - table of events and the sound event IDs to trigger. "2D" sounds are only audible to the local player
+  + on_draw
+  + on_play
+  + on_discard
++ sounds_3D - table of events and the sound event IDs to trigger. "3D" sounds are played for all players, originating from the card owner's position
+  + on_draw
+  + on_play
+  + on_discard
+
+Example:
+```lua
+    sounds_2D = {
+        on_play = "my_card_play_sound"
+        on_draw = "my_card_draw_sound"
+    }
+```
+If you require more flexible control over playing sounds, use [The Sound API](Sound+API)
+
 ## **Other Optional Properties**
 + `always_dirty` - set this flag to tell Enigma to re-draw this card every frame
 + `duration` - duration in seconds. Setting this on its own does not modify the card's behavior. It will do 2 things:
