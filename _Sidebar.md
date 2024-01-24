@@ -22,3 +22,4 @@
     + [Sound](Sound+API)
     + [Card Functions](Card+Functions)
     + [Events](Events+API)
+  + [Balance Reference](Balance+Reference)
