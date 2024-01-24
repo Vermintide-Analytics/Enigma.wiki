@@ -84,6 +84,21 @@ If you require more flexible control over playing sounds, use [The Sound API](So
 
 ## **Other Optional Properties**
 + `always_dirty` - set this flag to tell Enigma to re-draw this card every frame
++ `difficulty_scaling` - If this table is defined, at the time the card is created, specified number properties can be multiplied by given values in the table. For example, if you want your card to have a value called `some_value` that is 5 by default but scales up with difficulty, you would have the following snippet in your card definition:
+```
+some_value = 5,
+difficulty_scaling = {
+    some_value = {
+        normal = 1,         -- Recruit
+        hard = 1.5,         -- Veteran
+        harder = 2.2,       -- Champion
+        hardest = 3.3,      -- Legend
+        cataclysm = 5.4,    -- Cataclysm
+        cataclysm_2 = 6.4,  -- Cataclysm 2
+        cataclysm_3 = 7.4,  -- Cataclysm 3
+    },
+},
+```
 + `duration` - duration in seconds. Setting this on its own does not modify the card's behavior. It will do 2 things:
   + When the card is played, Enigma will add an entry to the card's `active_durations` table. For example, if a card with a duration if played twice in quick succession, that card's `active_durations` table will have 2 entries until they each individually expire. Querying the `active_durations` table is most useful when designing complex effects that occur in response to game events only while the card's duration is active.
   + A duration indicator be displayed at the top left of the card, for player convenience
