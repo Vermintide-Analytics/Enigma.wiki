@@ -99,6 +99,8 @@ difficulty_scaling = {
     },
 },
 ```
+Note: Attack cards have a default power scaling table (see [Balance Reference](https://github.com/Vermintide-Analytics/Enigma/wiki/Balance+Reference#approximate-difficulty-health-multipliers)) which you can override by defining a table `power_multiplier` within `difficulty_scaling`
+
 + `duration` - duration in seconds. Setting this on its own does not modify the card's behavior. It will do 2 things:
   + When the card is played, Enigma will add an entry to the card's `active_durations` table. For example, if a card with a duration if played twice in quick succession, that card's `active_durations` table will have 2 entries until they each individually expire. Querying the `active_durations` table is most useful when designing complex effects that occur in response to game events only while the card's duration is active.
   + A duration indicator be displayed at the top left of the card, for player convenience
