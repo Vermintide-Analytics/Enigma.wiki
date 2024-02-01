@@ -6,6 +6,12 @@ When you have defined a card pack, you get access to the following functions:
 
 They each take a table of card definitions. The index of each definition is the card ID, and must be unique within that card pack.
 
+NOTE: Other than Chaos cards, the only difference between the card types is what color they are. Enigma will allow you to define a passive card that instantly damages enemies or an attack card that simply grants a permanent effect. However, this may be confusing to the player, so it is generally advised that you follow the following guidelines when choosing what type your card should be:
++ Passive cards simply grant some permanent effect
++ Attack cards actively damage enemies
++ Chaos cards are cards that the player does NOT want. Barring special card interactions, they have a net-negative impact
++ Ability cards are everything that doesn't fit one of the above categories. Typically this means they have some immediate or duration effect that does not include damaging enemies
+
 ```lua
 pack_handle.register_passive_cards({
     example_passive_card_1 = {
